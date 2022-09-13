@@ -5,7 +5,7 @@ Currently, the most popular methods of online communication are through SMS or c
 SMS is not encrypted and hence not secure. Malicious individuals can easily gain access to the information being sent through SMS.
 For chat apps, although these chat app services do encrypt messages that users send, most chat app platforms will store your messages in their database, which puts the trust in these chat app services to keep our personal data safe.
 
-## Solution
+## Problem Solution
 
 SendSecure is a proposed feature that could be implemented into the Singpass application that will allow Singapore citizens and permanent residents to securely send their Singpass information to trusted people without having to go through and rely on external services. 
 
