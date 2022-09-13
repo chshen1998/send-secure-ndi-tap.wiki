@@ -5,7 +5,11 @@ For authentication, SendSecure makes use of Singpass OAuth2 for user authenticat
 ![Architecture Diagram](images/architecture-diagram.png)
 
 # Client & Server Sockets
-Client and Server make a socket connection and emit/listen to events from each other. Using sockets allows the requester to get the requestee's information immediately once the requestee have approved of sharing his/her information or receive a timeout notification when the information request has expired.
+Client and Server make a socket connection and emit/listen to events from each other. 
+
+Advantage of Sockets:
+
+Using sockets allows the requester to get immediate updates on the status of his/her opened information request. For example, the requester will receive the requestee's information immediately after the requestee has approved of sharing his/her information or will receive a timeout notification when the information request has expired.
 
 # Database & Caching
 
