@@ -26,6 +26,8 @@ There are many scenarios where SendSecure can be useful. In general, any scenari
 
 ## Demo Video
 
+YouTube link: https://youtu.be/L0J9PzdZ3a8 
+
 
 Currently SendSecure is not being hosted online
 
