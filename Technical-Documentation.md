@@ -20,5 +20,7 @@ Information Requests store:
 ## Caching
 SendSecure uses Redis for caching for storing temporary data, such as user data and open rooms.
 
+# Design Considerations
+
 
 
