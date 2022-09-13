@@ -1,4 +1,4 @@
-## Problem Statement & Background
+## Background
 
 Currently, the most popular methods of sharing information online are through SMS or chat apps like Telegram, Whatsapp and Facebook Messanger. However, the problem with these platforms is security and confidentiality. 
 
