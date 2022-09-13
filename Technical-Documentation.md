@@ -31,13 +31,13 @@ SendSecure uses Redis for caching for storing temporary data, such as user infor
 
 # Cloud Hosting
 
-Frontend: AWS Amplify
+SendSecure uses various AWS services to host on the cloud
+1. Frontend: AWS Amplify
+2. Backend: AWS EC2
+3. Database: AWS EC2
+4. Redis: AWS EC2
 
-Backend: AWS EC2
-
-Database: AWS EC2
-
-Redis: AWS EC2
+However, due to the fact that this application is not on-boarded with MyInfo, `http://localhost:3001/callback` is required to be set as the callback url when using OAuthentication with Singpass. As a result, the Authentication with Singpass cannot work when hosted on AWS. To see full working demo of SendSecure, please view my video demo here: https://github.com/chshen1998/send-secure-ndi-tap/wiki/User-Documentation#demo-video 
 
 
 
