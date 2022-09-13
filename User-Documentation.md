@@ -1,13 +1,13 @@
 ## Background
 
-Currently, the most popular methods of sharing information online are through SMS or chat apps like Telegram, Whatsapp and Facebook Messanger. However, the problem with these platforms is security and confidentiality. 
+Currently, the most popular methods of online communication are through SMS or chat apps such as Telegram and Facebook Messenger. However, the problem with these platforms is security and confidentiality. 
 
-SMS is not encrypted and hence not secure. Hackers can easily gain access to the information being sent through SMS.
-Chat apps although encrypted, most chat app platforms will store your messages in their database for between 24 hours or even years. This puts the trust o the chat app services to keep our personal data safe.
+SMS is not encrypted and hence not secure. Malicious individuals can easily gain access to the information being sent through SMS.
+For chat apps, although these chat app services do encrypt messages that users send, most chat app platforms will store your messages in their database, which puts the trust in these chat app services to keep our personal data safe.
 
-## Solution
+## Problem Solution
 
-SendSecure is a proposed feature that could be implemented into the Singpass application that will allow Singapore citizens and permanent residents to securely send their Singpass information to trusted people without having to go through external parties. 
+SendSecure is a proposed feature that could be implemented into the Singpass application that will allow Singapore citizens and permanent residents to securely send their Singpass information to trusted people without having to go through and rely on external services. 
 
 Using SendSecure, users can easily log in with Singpass authentication. After logging in, if they (requester) want to retrieve the information of another person (requestee), they can open an information request which will return a generated request code that remains valid for 2 minutes. This request code can be sent to the requestee. The requestee can then log into SendSecure and use the request code to join the information request and approve the personal information from MyInfo to share with the requester. 
 
@@ -22,8 +22,11 @@ There are many scenarios where SendSecure can be useful. In general, any scenari
 
 ## User Experience Diagram
 
-![User Experience Flow Diagram](github-wiki/user-flow.png)
-## Demo
+![User Experience Flow Diagram](images/user-flow.png)
+
+## Demo Video
+
+YouTube link: https://youtu.be/L0J9PzdZ3a8 
 
 
 Currently SendSecure is not being hosted online
