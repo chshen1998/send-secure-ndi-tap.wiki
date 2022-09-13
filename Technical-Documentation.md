@@ -9,18 +9,13 @@ SendSecure implements Singpass OAuth2 for user authentication and retrieving use
 # Database & Caching
 
 ## Database
-SendSecure uses MongoDB to store all information requests that were approved by the requestee.
+SendSecure uses MongoDB to store all information requests that were approved by the requestee. This is for tracking reason
 
-Information Requests are stored in the database as:
-
-```
-InformationRequest {
-    requester_uinfin: String,
-    requestee_uinfin: String,
-    scopes: String
-}
-```
-
+Information Requests store:
+1. Requester uinfin
+2. Requestee uinfin
+3. Scopes
+4. Timestamps
 
 
 
