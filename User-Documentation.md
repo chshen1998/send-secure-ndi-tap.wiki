@@ -11,4 +11,17 @@ SendSecure is a proposed feature that could be implemented into the Singpass app
 
 Using SendSecure, users can easily log in with Singpass authentication. After logging in, if they (requester) want to retrieve the information of another person (requestee), they can open an information request which will return a generated request code that remains valid for 2 minutes. This request code can be sent to the requestee. The requestee can then log into SendSecure and use the request code to join the information request and approve the personal information from MyInfo to share with the requester. 
 
-SendSecure implements MyInfo OAuth2 for user authentication and retrieving user information and sockets to send information from the requestee to the requester.
+## Use Cases
+
+There are many scenarios where SendSecure can be useful. In general, any scenario where one's personal information that is stored by Singpass needs to be shared with a trusted party can utilize SendSecure.
+
+### Use Case Examples
+1. Alice is a Junior College student who requires her mother's NRIC to fill up certain school forms. However, Alice's Mother is overseas and is unable to fill up the school forms herself. Alice being aware of the vulnerabilities of SMS, tells her mother about SendSecure. Now with SendSecure, Alice can receive her mother's necessary personal information without the risk of hackers getting hold of her mother's information.
+
+2.
+
+## SendSecure Demo
+
+
+Currently SendSecure is not being hosted online
+
