@@ -1,8 +1,13 @@
 # Architecture Overview
 
+## Authentication
 SendSecure makes use of Singpass OAuth2 for user authentication and retrieves user information from the Myinfo server.
 
+## Client Server Sockets
+
 Client and Server make a socket connection and emit/listen to events from each other. Using sockets allows the requester to get the requestee's information immediately once the requestee have approved of sharing his/her information or receive a timeout notification when the information request has expired.
+
+## Diagram
 
 ![Architecture Diagram](images/architecture-diagram.png)
 
