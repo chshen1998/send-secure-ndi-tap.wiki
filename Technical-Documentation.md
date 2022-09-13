@@ -13,13 +13,13 @@ SendSecure uses MongoDB to store all information requests that were approved by 
 
 Information Requests are stored in the database as:
 
-`
+```
 InformationRequest {
     requester_uinfin: String,
     requestee_uinfin: String,
     scopes: String
 }
-`
+```
 
 
 
