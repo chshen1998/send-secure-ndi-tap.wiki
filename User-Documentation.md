@@ -24,7 +24,7 @@ There are many scenarios where SendSecure can be useful. In general, any scenari
 
 ![User Experience Flow Diagram](images/user-flow.png)
 
-## Demo
+## Demo Video
 
 
 Currently SendSecure is not being hosted online
