@@ -22,7 +22,7 @@ There are many scenarios where SendSecure can be useful. In general, any scenari
 
 ## User Experience Diagram
 
-![User Experience Flow Diagram](github-wiki/user-flow.png)
+![User Experience Flow Diagram](images/user-flow.png)
 ## Demo
 
 
