@@ -13,9 +13,9 @@ Cache is used to temporarily store user information and information request deta
 # Database & Caching
 
 ## Database
-SendSecure uses MongoDB to store transaction logs, when requestee approves information request and sends personal information to the requester. This is for tracking reason and in part of the MyInfo technical requirements.
+SendSecure uses MongoDB to store transaction logs, whenever an information request is complete and the requestee personal information is sent to the requester. These transaction logs can be used for disputing potential issue management involving misuse of personal information and is part of the technical requirement of implementing Myinfo into SendSecure.
 
-Information Requests store:
+Each information request transaction log stores the following information:
 1. Requester uinfin
 2. Requestee uinfin
 3. Scopes
