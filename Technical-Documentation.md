@@ -42,7 +42,7 @@ SendSecure link: https://main.d16toymsnxyjhr.amplifyapp.com/
 
 **IMPORTANT: However, due to the fact that this application is not on-boarded with MyInfo, `http://localhost:3001/callback` is required to be set as the callback url when using authentication with Singpass. As a result, the Authentication with Singpass cannot work when hosted on AWS. To see full working demo of SendSecure, please view my user documentation:** https://github.com/chshen1998/send-secure-ndi-tap/wiki/User-Documentation#demo-video 
 
-![MyInfo FAQ](images/myinfo-faq.png)
+![MyInfo FAQ](images/info-faq.png)
 
 
 
