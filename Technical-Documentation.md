@@ -6,7 +6,7 @@ Client and Server make a socket connection and emit/listen to events from each o
 
 Database is used to store transaction logs for potential issue management, e.g. misuse of personal information.
 
-Cache is used to temporarily store user information and information request details. Caching is preferred over a database for these purposes due to faster read and write times.
+Cache is used to temporarily store user information and information request details. Caching is preferred over a database for these purposes due to faster read and write times, as well as the fact that the data stored in the cache are temporary. The data related to each information requested stored in the cache is deleted when the information request is either completed or expired. 
 
 ![Architecture Diagram](images/architecture-diagram.png)
 
