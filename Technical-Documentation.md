@@ -29,6 +29,17 @@ Each information request transaction log stores the following information:
 ## Caching
 SendSecure uses Redis for caching for storing temporary data, such as user information and information request details. Caching is preferred over a database for these purposes due to faster read and write times, as well as the fact that the data stored in the cache are temporary. The data relating to each information requested stored in the cache is deleted when the information request is either completed or expired. 
 
+# Cloud Hosting
+
+Frontend: AWS Amplify
+
+Backend: AWS EC2
+
+Database: AWS EC2
+
+Redis: AWS EC2
+
+
 
 
 
