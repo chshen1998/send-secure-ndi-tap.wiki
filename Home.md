@@ -4,5 +4,5 @@ SendSecure is a proposed full-stack web application that will allow Singapore ci
 
 # Table of Contents
 1. Project Background
-2. Use Cases 
+2. Use Case & Demo
 3. Technical Documentation
