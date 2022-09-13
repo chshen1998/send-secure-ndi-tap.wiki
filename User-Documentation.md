@@ -3,7 +3,7 @@
 Currently, the most popular methods of online communication are through SMS or chat apps such as Telegram and Facebook Messenger. However, the problem with these platforms is security and confidentiality. 
 
 SMS is not encrypted and hence not secure. Malicious individuals can easily gain access to the information being sent through SMS.
-Although these chat apps do encrypt messages that users send, most chat app platforms will store your messages in their database, which puts the trust in these chat app services to keep our personal data safe.
+For chat apps, although these chat app services do encrypt messages that users send, most chat app platforms will store your messages in their database, which puts the trust in these chat app services to keep our personal data safe.
 
 ## Solution
 
