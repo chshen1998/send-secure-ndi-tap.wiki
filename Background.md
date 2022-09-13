@@ -7,4 +7,8 @@ Chat apps although encrypted, most chat app platforms will store your messages i
 
 ## Solution
 
-SendSecure is a proposed feature that could be implemented into the Singpass application that will allow Singapore citizens/permanent residents to securely send their Singpass information to trusted people without having to go through external parties. SendSecure implements MyInfo OAuth2 for user authentication and retrieving user information and sockets to send information from the requestee to the requester.
+SendSecure is a proposed feature that could be implemented into the Singpass application that will allow Singapore citizens and permanent residents to securely send their Singpass information to trusted people without having to go through external parties. 
+
+Using SendSecure, users can easily log in with Singpass authentication. After logging in, if they (requester) want to retrieve the information of another person (requestee), they can open an information request which will return a generated request code that remains valid for 2 minutes. This request code can be sent to the requestee. The requestee can then log into SendSecure and use the request code to join the information request and approve the personal information from MyInfo to share with the requester. 
+
+SendSecure implements MyInfo OAuth2 for user authentication and retrieving user information and sockets to send information from the requestee to the requester.
