@@ -4,6 +4,10 @@ SendSecure makes use of Singpass OAuth2 for user authentication and retrieves us
 
 Client and Server make a socket connection and emit/listen to events from each other. Using sockets allows the requester to get the requestee's information immediately once the requestee have approved of sharing his/her information or receive a timeout notification when the information request has expired.
 
+Database is used to store transaction logs for potential issue management, e.g. misuse of personal information.
+
+Cache is used to temporarily store user information and information request details. Caching is preferred over a database for these purposes due to faster read and write times.
+
 ![Architecture Diagram](images/architecture-diagram.png)
 
 # Database & Caching
