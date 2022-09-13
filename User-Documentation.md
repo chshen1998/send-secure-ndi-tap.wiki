@@ -21,8 +21,8 @@ There are many scenarios where SendSecure can be useful. In general, any scenari
 2. Alice and Bob are booking plane tickets for a holiday trip. Alice agreed to help Bob buy the tickets but requires Bob's passport number in order to do so. Instead of Bob sending his passport number to Alice through Facebook Messenger which would store his messages, Bob uses SendSecure to share his passport number with Alice.
 
 ## User Experience Diagram
-[[github-wiki/user-flow.png]]
 
+![User Experience Flow Diagram](github-wiki/user-flow.png)
 ## Demo
 
 
